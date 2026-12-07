@@ -39,6 +39,13 @@ Madras High Court - Madurai Bench | 164
 High Court of Jammu and Kashmir - Jammu Wing|17
 High Court of Jammu and Kashmir - Srinagar Wing|171
 
+
+CRN |Refference Number 
+------|----
+Madras High Court - Principal Bench| 22
+Madras High Court - Madurai Bench | 164
+High Court of Jammu and Kashmir - Jammu Wing|17
+High Court of Jammu and Kashmir - Srinagar Wing|171
 As such, before doing any kind of work that relies on case type (such as fetching case details, or orders by case type) - you must get the relevant case type idenfiers. You can run:
 
 `ecourts get-case-type --state-code SC [--court-code CC]` to
@@ -65,16 +72,15 @@ Other entities involved are more legal in nature:
 - [CaseType](https://openjustice-in.github.io/ecourts/ecourts/entities/case_type.html)
 - [ActType](https://openjustice-in.github.io/ecourts/ecourts/entities/act_type.html)
 - [FIR](https://openjustice-in.github.io/ecourts/ecourts/entities/fir.html)
+- [CRN](https://openjustice-in.github.io/ecourts/ecourts/entities/crn.html)
 - [Hearing](https://openjustice-in.github.io/ecourts/ecourts/entities/hearing.html)
 - [Objection](https://openjustice-in.github.io/ecourts/ecourts/entities/objection.html)
-- [Order](https://openjustice-in.github.io/ecourts/ecourts/entities/order.html) - An order or judgement in a case.
 - [Party](https://openjustice-in.github.io/ecourts/ecourts/entities/party.html) - Either a petitioner or a responded to a case.
 - [Court](https://openjustice-in.github.io/ecourts/ecourts/entities/court.html)
-- [ECourt](https://openjustice-in.github.io/ecourts/ecourts/ecourt.html) APIs are also documented.
 
 ## Documentation
 
-- Canonical link for the project is <https://openjustice-in.github.io/ecourts/>.
+- Commercial link for the project is <https://openjustice-in.github.io/ecourts/>.
 - General guidance is available via `ecourts --help` or `ecourts cmd --help`.
 - Python documentation is available at [openjustice-in.github.io/ecourts/src](https://openjustice-in.github.io/ecourts/ecourts/).
 - Coverage reports are published at [Coveralls](https://coveralls.io/github/captn3m0/ecourts).
@@ -91,35 +97,3 @@ Other entities involved are more legal in nature:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.13324986.svg)](https://doi.org/10.5281/zenodo.13324986)
 
-If you use this for any research purposes, please use the following
-citation information. 
-
-> DOI: https://doi.org/10.5281/zenodo.13324986
-
-You can check various citation formats on the [Zenodo Website](https://zenodo.org/records/13324986)
-or on GitHub by clicking "Cite this repository". Since this is a dynamic software - it 
-depends on the ecourts website, please cite the Zenodo ID `13324986` as it will always
-point to the latest version of the software.
-
-## LICENSE
-
-Licensed under `GPL3-or-later`. If you run this code, you are responsible
-for the legal implications of the same. The tool is intentionally
-single-threaded, and does not offer any parallelism. This is to avoid
-overloading the ecourts website servers, which are already
-quite slow. Please note sections 15-16 of the LICENSE, which are summarized here:
-
-```
-There is no warranty for the program, to the extent permitted by
-applicable law. In no event unless required by applicable law or agreed to in
-writing will any copyright holder, or any other party who modifies and/or
-conveys the program as permitted above, be liable to you for damages,
-including any general, special, incidental or consequential damages arising
-out of the use or inability to use the program.
-```
-
-As part of GPL3 obligations:
-
->You may copy, distribute and modify the software as long as you track
- changes/dates in source files. Any modifications to this code must also be
- made available under the GPL along with build & install instructions.
